@@ -16,7 +16,7 @@
 ### Faturamento Total
 Receita líquida: quantidade × preço unitário, já com o desconto de cada venda.
 
-'''dax
+```dax
 Faturamento Total = 
 SUMX(
     Vendas;
@@ -24,66 +24,66 @@ SUMX(
     Vendas[Preço Unitário] *
     (1 - Vendas[Desconto (%)])
 )
-'''
+```
 
 ### Total de Pedidos
 
 
-'''dax
+```dax
 Total de Pedidos = 
 DISTINCTCOUNT(Vendas[Pedido]
 )
-'''
+```
 
 ### Custo Total
 
 
-'''dax
+```dax
 Custo Total = 
 SUMX(
     Vendas;
     Vendas[Quantidade] *
     Vendas[Custo Unitário]
 )
-'''
+```
 
 ### Lucro total
 
 
-'''dax
+```dax
 Lucro = 
     [Faturamento Total] - [Custo Total]
-'''
+```
 
 ### Margem (%)
 
 
-'''dax
+```dax
 Margem (%) = 
 DIVIDE( 
     [Lucro] ; 
     [Faturamento Total] ; 
     0 
     )
-'''
+```
 
 ### Quantidade Vendida
 
 
-'''dax
+```dax
 Quantidade Vendida = 
 SUM(Vendas[Quantidade]
 )
-'''
+```
 
 ### Ticket Médio
 
 
-'''dax
+```dax
 Ticket Médio = 
 DIVIDE(
     [Faturamento Total];
     [Total de Pedidos];
     0
 )
-'''
+```
