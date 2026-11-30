@@ -2,7 +2,7 @@
 
 Projeto de vendas anual de uma empresa fictícia.( Não são dados reais), intuito de mostrar a evolução de uma empresa com base em suas vendas durante o período de 2025, levando em consideração o faturamento total da empresa, utilizando comparação de cada mês do ano, aonde pode ser filtrado por categorias, meses e localidade, sendo assim possível verificar margem de lucro e de gasto para cada produto ou categoria.  
 
-![Visão geral](Prints Dashboard/01-Visão-Geral.png)
+![Visão geral](Prints/01-Visão-Geral.png)
 
 ## Medidas DAX
 
