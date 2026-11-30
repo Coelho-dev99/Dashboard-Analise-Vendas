@@ -1,4 +1,7 @@
-# Dashboard-Analise-Vendas
+# Dashboard de Análise de Vendas
+
+Projeto de vendas anual de uma empresa fictícia.( Não são dados reais), intuito de mostrar a evolução de uma empresa com base em suas vendas durante o período de 2025, levando em consideração o faturamento total da empresa, utilizando comparação de cada mês do ano, aonde pode ser filtrado por categorias, meses e localidade, sendo assim possível verificar margem de lucro e de gasto para cada produto ou categoria.  
+
 
 ## Medidas DAX
 
@@ -14,7 +17,7 @@
 
 
 ### Faturamento Total
-Receita líquida: quantidade × preço unitário, já com o desconto de cada venda.
+Valor das vendas: quantidade × preço unitário, já com desconto aplicado
 
 ```dax
 Faturamento Total = 
@@ -27,16 +30,15 @@ SUMX(
 ```
 
 ### Total de Pedidos
-
+Conta os pedidos diferentes, sem repetir o mesmo código. 
 
 ```dax
 Total de Pedidos = 
-DISTINCTCOUNT(Vendas[Pedido]
-)
+DISTINCTCOUNT(Vendas[Pedido])
 ```
 
 ### Custo Total
-
+Quantidade x Custo Unitário, ele reduz o que o cliente paga, não o que a empresa gastou. 
 
 ```dax
 Custo Total = 
@@ -47,16 +49,16 @@ SUMX(
 )
 ```
 
-### Lucro total
-
+### Lucro
+Faturamento Total - Custo Total, Valor gerado é o lucro total. 
 
 ```dax
 Lucro = 
     [Faturamento Total] - [Custo Total]
 ```
 
-### Margem (%)
-
+### Margem(%)
+De cada 100% vendidos, quanto sobra como lucro. O DIVIDE evita erro quando o denominador é igual a zero. 
 
 ```dax
 Margem (%) = 
@@ -68,16 +70,15 @@ DIVIDE(
 ```
 
 ### Quantidade Vendida
-
+Soma das unidade vendidas.
 
 ```dax
 Quantidade Vendida = 
-SUM(Vendas[Quantidade]
-)
+SUM(Vendas[Quantidade])
 ```
 
 ### Ticket Médio
-
+Faturamento médio por cada pedido. 
 
 ```dax
 Ticket Médio = 
