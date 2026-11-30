@@ -4,6 +4,15 @@ Projeto de vendas anual de uma empresa fictícia.( Não são dados reais), intui
 
 ![Visão geral](Prints/01-Visão-Geral.png)
 
+
+## Ferramentas
+Power BI Desktop · DAX · Excel
+
+## Dados
+Base fictícia, de jan a dez/2025: 600 pedidos, 13 colunas, 15 produtos,
+4 categorias, 5 regiões, 3 canais de venda e 6 vendedores.
+
+
 ## Medidas DAX
 
 | Medida | Pergunta de negócio que responde |
