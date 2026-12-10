@@ -2,7 +2,7 @@
 
 Dashboard em Power BI com as vendas de 2025 de uma empresa fictícia, feito para a gestão acompanhar faturamento, lucro e margem por mês, produto, categoria, região, canal de venda e vendedor.
 
-![Visão geral do dashboard](prints/01-visao-geral.png)
+![Visão geral](Prints%20Dashboard/01-Vis%C3%A3o-Geral.png)
 
 ## Objetivo
 
