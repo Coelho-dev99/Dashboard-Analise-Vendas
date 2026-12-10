@@ -35,7 +35,7 @@ A planilha `base_venda.xlsx` tem três abas (Vendas, Dicionário de Dados e Perg
 
 ## Modelo de dados
 
-![Modelo de dados](prints/05-modelo-de-dados.png)
+![Modelo de dados](Prints%20Dashboard/05-Modelo-de-dados.png)
 
 O modelo tem três tabelas:
 
@@ -163,25 +163,25 @@ São três páginas. As páginas **Visão geral** e **Produtos** têm os filtros
 
 KPIs (faturamento, lucro, custo, margem, pedidos, ticket médio e unidades), evolução mensal de faturamento, margem e pedidos, e a divisão por canal, categoria e região.
 
-![Visão geral](prints/01-visao-geral.png)
+Faturamento por produto e por vendedor, mais uma tabela com faturamento, quantidade, lucro e margem de cada um dos 15 produtos.
 
 ### Produtos
 
 Faturamento por produto e por vendedor, mais uma tabela com faturamento, quantidade, lucro e margem de cada um dos 15 produtos.
 
-![Produtos](prints/02-produtos.png)
+![Produtos](Prints%20Dashboard/02-Produtos.png)
 
 ### Principais insights
 
 Página de texto com as conclusões da análise e os pontos de atenção.
 
-![Principais insights](prints/03-insights.png)
+![Principais insights](Prints%20Dashboard/03-Insights.png)
 
 ### Filtros aplicados
 
 Exemplo com Região = Centro-Oeste e Categoria = Informática: todos os KPIs e gráficos se recalculam (R$ 123,25 mil de faturamento, margem de 25,86% e 36 pedidos).
 
-![Dashboard com filtros aplicados](prints/04-filtros-aplicados.png)
+![Dashboard com filtros aplicados](Prints%20Dashboard/04-Filtro-Aplicado.png)
 
 ## Principais insights
 
